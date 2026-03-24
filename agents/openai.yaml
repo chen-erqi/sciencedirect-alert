@@ -1,0 +1,4 @@
+interface:
+  display_name: "ScienceDirect Alert"
+  short_description: "Query ScienceDirect alerts and volumes"
+  default_prompt: "Use $sciencedirect-alert to review a ScienceDirect journal alert or volume and produce a structured summary."
